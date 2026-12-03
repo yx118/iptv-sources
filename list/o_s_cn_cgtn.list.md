@@ -11,4 +11,4 @@
 | 5 | CGTN Français (576p) [Not 24/7] | CGTN | <https://news.cgtn.com/resource/live/french/cgtn-f.m3u8> |
 | 6 | CGTN Русский (576p) | CGTN | <https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8> |
 
-Updated at **Wed Dec 02 2026 07:29:49 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 03 2026 09:45:05 GMT+0000 (Coordinated Universal Time)**
